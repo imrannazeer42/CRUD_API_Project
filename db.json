@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "name": "Imran Nazeer",
+      "email": "imrannazeeribupoto42@gmail.com",
+      "contact": "03073460720",
+      "id": "hOi-wTSEAgg"
+    },
+    {
+      "name": "IMRAN NAZEER IBUPOTO",
+      "email": "imrannazeeribupoto42@gmail.com",
+      "contact": "0300",
+      "id": "NZoLNDzo42M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
